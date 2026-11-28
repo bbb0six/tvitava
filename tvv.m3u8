@@ -705,18 +705,18 @@ http://79.116.29.121:8069/udp/239.255.3.4:1234
 http://79.116.29.121:8069/udp/239.255.3.1:1234
 #EXTINF:0 group-title="ES",8 Madrid
 http://79.116.29.121:8069/udp/239.10.20.59:1234
+#EXTINF:0 group-title="Music",HIT TV
+http://79.116.29.121:8069/udp/239.10.20.62:1234
 #EXTINF:0 group-title="ES",Star TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
-#EXTINF:0 group-title="ES",TVE Int EU
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8
 #EXTINF:0 group-title="ES",RTVE 24h
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr_720.m3u8
+#EXTINF:0 group-title="ES",TVE Int EU
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8
 #EXTINF:0 group-title="PT",RTP 1
 http://50.7.120.34:8080/RTP_1/index.m3u8
 #EXTINF:0 group-title="PT",TVI
 http://50.7.120.34:8080/TVI/index.m3u8
-#EXTINF:0 group-title="test",327
-http://50.7.120.34:8080/SIC/index.m3u8
 #EXTINF:0 group-title="test",328
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",329
@@ -784,10 +784,10 @@ http://77.85.236.219:6061/play/BNT_4/index.m3u8
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 group-title="Music",Eska TV HD
 http://46.149.222.219:18002/eskatvhd
+#EXTINF:-1 group-title="Music",Eska TV Extra
+http://46.149.222.219:18002/eskatvextrahd
 #EXTINF:-1 group-title="Music",Eska Rock TV
 http://46.149.222.219:18002/eskarocktv
-#EXTINF:0 group-title="Music",HIT TV
-http://79.116.29.121:8069/udp/239.10.20.62:1234
 #EXTINF:0 group-title="Music",M6 Music
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:0 group-title="Music",360 TuneBox
@@ -938,10 +938,12 @@ https://aegis-cloudfront-1.tubi.video/d6cbb0de-68e4-4f3b-82f9-bf5d526e0bde/index
 https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 #EXTINF:0 group-title="USA",CBS News
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
-#EXTINF:0 group-title="USA",Fox News
-https://tvsen6.aynaott.com/foxnews/index.m3u8
-#EXTINF:0 group-title="USA",MSNBC
-https://tvsen6.aynaott.com/msnbc/index.m3u8
+#EXTINF:-1 group-title="USA",Fox News Channel
+#EXTVLCOPT:http-referrer=https://usnewson.com
+https://p14.usnlive.com/stream/foxnews.m3u8
+#EXTINF:-1 group-title="USA",MSNBC
+#EXTVLCOPT:http-referrer=https://usnewson.com
+https://p14.usnlive.com/stream/msnbc.m3u8
 #EXTINF:0 group-title="USA",CNBC
 https://amg01079-nbcuuk-amg01079c1-samsung-it-1255.playouts.now.amagi.tv/playlist/amg01079-nbcuukfast-cnbcpe-samsungit/playlist.m3u8
 #EXTINF:0 group-title="USA",Fox Live Now
@@ -1032,14 +1034,14 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 http://138.121.15.230:9001/TELEMUNDO/index.m3u8
 #EXTINF:0 group-title="World",CNN Español
 http://138.121.15.230:9001/CNN-ESPANOL/index.m3u8
-#EXTINF:0 group-title="World",CNN Chile
-http://45.235.37.227/cnnchilehd/index.m3u8
 #EXTINF:0 group-title="World",Canal 13
 http://45.235.37.226/canal13hd/index.m3u8
 #EXTINF:0 group-title="World",NTN24
 http://45.235.37.226/ntn24/index.m3u8
 #EXTINF:0 group-title="World",A3 Internacional
 http://45.235.37.226/antena3/index.m3u8
+#EXTINF:0,484
+https://hls.goodgame.ru/hls/180805.m3u8
 #EXTINF:0,485
 http://84.22.55.2:8032/play/s361
 #EXTINF:0,486
