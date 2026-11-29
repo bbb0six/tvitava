@@ -1408,7 +1408,7 @@ http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 group-title="World",665
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 #EXTINF:0 group-title="World",666
-http://90.183.52.46:4000/play/a060/index.m3u8
+https://live.jefimija.eu/hls/stream_src/index.m3u8
 #EXTINF:-1 group-title="World",667
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
 #EXTINF:-1 group-title="World",668
@@ -1627,8 +1627,8 @@ https://live-edge.rtl.lu/channel1/smil:channel1/playlist.m3u8
 https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
 #EXTINF:0,773
 https://live-edge.rtl.lu/rtlgold/smil:rtlgold/playlist.m3u8
-#EXTINF:0,774
-https://live.jefimija.eu/hls/stream_src/index.m3u8
+#EXTINF:0,tr+3
+https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/teleregione/master.m3u8?start=now-3h30m&end=now-3h
 #EXTINF:0,775
 https://ch21napoli-cdn.encoders.immergo.tv/1/streamPlaylist.m3u8
 #EXTINF:0,776
