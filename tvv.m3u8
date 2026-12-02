@@ -565,7 +565,8 @@ http://77.68.40.210:8888/hls/cronache.m3u8
 #EXTINF:0 group-title="V",Radio Radio
 https://stream-200912.castr.net/646b335e2291a2022444bb7c/live_206703701da711ee9e97cf60d6eac982/tracks-v1a1/rewind-14400.ts.m3u8
 #EXTINF:0 group-title="V",Telerama
-https://str03.fluid.stream/TeleRama/livestream/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://players.fluidstream.it/
+https://str03.fluid.stream/TeleRama/livestream/master.m3u8
 #EXTINF:0 group-title="V",Telefoggia
 https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/master.m3u8
 #EXTINF:0 group-title="V",Studio 100
@@ -580,9 +581,8 @@ https://59d7d6f47d7fc.streamlock.net/canale2/canale2/master.m3u8
 https://59d7d6f47d7fc.streamlock.net/canale7/canale7/master.m3u8
 #EXTINF:0 group-title="V",Urania
 https://69d6d7eab63943c4810c4098feaa0d9c.msvdn.net/live/S76542633/a8BwWIUxagF6/playlist.m3u8
-#EXTINF:0 group-title="V",Tele A1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 OPR/139.0.0.0
-https://stream.ets-sistemi.it:2020/hls/telea1-live/telea1-live.m3u8
+#EXTINF:0 group-title="V",Video Nola
+https://video.gigli.tv/hls/abr/videonola/master.m3u8
 #EXTINF:0 group-title="V",Canale 122
 https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
 #EXTINF:0 group-title="V",Primaset
@@ -591,20 +591,21 @@ https://primaset.servizistreaming.it/hls/streamingcanale1.m3u8
 https://primaset.servizistreaming.it/hls/streamingcanale2.m3u8
 #EXTINF:0 group-title="V",Notix TV
 https://primaset.servizistreaming.it/hls/streamingcanale3.m3u8
-#EXTINF:0 group-title="V",Reggio TV
-https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/index.m3u8
 #EXTINF:0 group-title="V",TRC Modena
 https://trm-trcmodena.cdn.netrw.it/event/hls/ccr/trcmodena/master.m3u8?start=now-1h&end=now
 #EXTINF:0 group-title="V",TVRS
 https://cdn8.streamshow.it/cloud-tvrs/tvrs/manifest.mpd
-#EXTINF:0 group-title="V",269 TV
-http://185.91.68.35:1935/live/cdn3/playlist.m3u8
-#EXTINF:0 group-title="V",270 TV
-http://185.91.68.35:1935/live/cdn5/playlist.m3u8
-#EXTINF:0 group-title="V",Canale Italia
-https://liveac915ha.streamcloud.it/channel10/playlist.m3u8
+#EXTINF:0 group-title="V",Reggio TV
+https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/index.m3u8
+#EXTINF:0 group-title="V",TEN Calabria
+https://streamcdnr9-7640f9b3494e4d1fb307f886e3b60402.msvdn.net/live/S41081260/ohLhSxDNpDNC/master.m3u8
+#EXTINF:0 group-title="V",Calabria TV
+https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/master.m3u8
+#EXTINF:0 group-title="V",Tele A1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 OPR/139.0.0.0
+https://stream.ets-sistemi.it:2020/hls/telea1-live/telea1-live.m3u8
 #EXTINF:0 group-title="V",Giornale Radio TV
-https://gr.fluid.stream/GR_tv/livestream/index.m3u8
+https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
 #EXTINF:0 group-title="V",Orler TV
 https://w1.mediastreaming.it/orlertv/livestream/master.m3u8
 #EXTINF:0 group-title="V",Value24
@@ -1031,20 +1032,20 @@ http://41.205.93.154/ZEE-TV/mpegts
 http://5.57.74.130:8000/play/a0dh
 #EXTINF:0 group-title="World",MTV Global
 http://85.14.32.26:8800/udp/239.100.10.67:5000
-#EXTINF:0 group-title="World",Telesur Español
-https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
-#EXTINF:0 group-title="World",Telesur English
-https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
+#EXTINF:0 group-title="World",MTV France
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
+#EXTINF:0 group-title="World",MTV Latino
+http://45.181.121.85:25461/test/test/115
 #EXTINF:0 group-title="World",Canal 13
 http://45.235.37.226/canal13hd/index.m3u8
 #EXTINF:0 group-title="World",NTN24
 http://45.235.37.226/ntn24/index.m3u8
 #EXTINF:0 group-title="World",A3 Internacional
 http://45.235.37.226/antena3/index.m3u8
-#EXTINF:0,486
-http://5.57.74.130:8000/play/a0dh
-#EXTINF:0,487
-https://hls.goodgame.ru/hls/180805.m3u8
+#EXTINF:0 group-title="World",Telesur Español
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+#EXTINF:0 group-title="World",Telesur English
+https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 #EXTINF:0 group-title="World",Telemundo Internacional
 http://138.121.15.230:9001/TELEMUNDO/index.m3u8
 #EXTINF:0 group-title="World",CNN Español
@@ -1599,9 +1600,9 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/t18
 #EXTINF:0,760
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk-sat/index.m3u8
 #EXTINF:0,761
-https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+http://85.14.32.26:8800/udp/239.100.10.23:5000
 #EXTINF:0,762
-https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
+http://85.14.32.26:8800/udp/239.100.10.22:5000
 #EXTINF:0,763
 http://84.54.128.52:9999/BTV
 #EXTINF:0,764
