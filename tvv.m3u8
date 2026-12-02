@@ -784,7 +784,7 @@ https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/index.m3u8
 #EXTINF:0 group-title="World",3cat info
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 #EXTINF:0 group-title="test",358
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
+http://79.101.50.1:10104
 #EXTINF:0 group-title="Music",2TV LT
 https://lnk5511.bstrm.net/live/687e3ff1679c8d4d68fab6c5/hd/manifest.mpd
 #EXTINF:0 group-title="Music",360 TuneBox
@@ -907,9 +907,8 @@ https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
 #EXTINF:-1 group-title="MDS",MDS Italia AU
 https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
-#EXTINF:-1 group-title="test",420
-#EXTVLCOPT:http-referrer=https://usnewson.com
-https://p14.usnlive.com/stream/bloomberg.m3u8
+#EXTINF:-1 group-title="MDS",MDS TGCOM24
+https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
 #EXTINF:0 group-title="USA",ABC 7
 http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:0 group-title="USA",NBC
@@ -1028,10 +1027,10 @@ http://41.205.93.154/BRAVO/mpegts
 http://41.205.93.154/NICKTOONS/mpegts
 #EXTINF:0,478
 http://41.205.93.154/ZEE-TV/mpegts
-#EXTINF:0,479
-http://5.57.74.130:8000/play/a0dh
 #EXTINF:0 group-title="World",MTV Global
 http://85.14.32.26:8800/udp/239.100.10.67:5000
+#EXTINF:0 group-title="World",MTV Germany
+http://90.183.52.46:4000/play/a045/index.m3u8
 #EXTINF:0 group-title="World",MTV France
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:0 group-title="World",MTV Latino
@@ -1598,7 +1597,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnew
 #EXTINF:0,759
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/t18/t18-dm.m3u8
 #EXTINF:0,760
-https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk-sat/index.m3u8
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8
 #EXTINF:0,761
 http://85.14.32.26:8800/udp/239.100.10.23:5000
 #EXTINF:0,762
@@ -1610,11 +1609,11 @@ http://84.54.128.52:9999/BNT2
 #EXTINF:0,765
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
 #EXTINF:0,766
-https://4.hls.gd/ch2618/mono.m3u8?token=olgasergej.v2_0L-wlfH79zLTC-AQbIYMGIZpLszzFX4xPioKjtffrnDI1LRdT9HpBDh1EabDUpl_m14fNWRwF17LwGk
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk-sat/index.m3u8
 #EXTINF:0,767
-https://4.hls.gd/ch2619/mono.m3u8?token=olgasergej.v2_RDBH0KJMoM11t5Tea9PjWO8IBgoGbr6DwAnltWOK5ShPRj8S2-Y-7TICiIkMmKl1VIEyYy9OS7_RlTg
+https://4.hls.gd/ch2618/mono.m3u8?token=olgasergej.v2_0L-wlfH79zLTC-AQbIYMGIZpLszzFX4xPioKjtffrnDI1LRdT9HpBDh1EabDUpl_m14fNWRwF17LwGk
 #EXTINF:0,768
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8
+https://4.hls.gd/ch2619/mono.m3u8?token=olgasergej.v2_RDBH0KJMoM11t5Tea9PjWO8IBgoGbr6DwAnltWOK5ShPRj8S2-Y-7TICiIkMmKl1VIEyYy9OS7_RlTg
 #EXTINF:0,769
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
 #EXTINF:0,770
@@ -1625,8 +1624,8 @@ https://live-edge.rtl.lu/channel1/smil:channel1/playlist.m3u8
 https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
 #EXTINF:0,773
 https://live-edge.rtl.lu/rtlgold/smil:rtlgold/playlist.m3u8
-#EXTINF:0,tr+3
-https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/teleregione/master.m3u8?start=now-3h30m&end=now-3h
+#EXTINF:0,774
+http://90.183.52.46:4000/play/a049/index.m3u8
 #EXTINF:0,775
 https://ch21napoli-cdn.encoders.immergo.tv/1/streamPlaylist.m3u8
 #EXTINF:0,776
