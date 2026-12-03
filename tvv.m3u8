@@ -667,13 +667,13 @@ https://lge-lgla2.otteravision.com/lge/lgla1/lgla1.m3u8
 #EXTINF:0 group-title="ES",La 2
 https://lge-lgla2.otteravision.com/lge/lgla2/lgla2.m3u8
 #EXTINF:0 group-title="ES",Antena 3
-http://79.116.29.121:8069/udp/239.10.20.9:1234
+http://90.163.85.113:8093/stream/20/index.m3u8
 #EXTINF:0 group-title="ES",Cuatro
 http://79.116.29.121:8069/udp/239.250.5.2:1234
 #EXTINF:0 group-title="ES",Telecinco
 http://79.116.29.121:8069/udp/239.250.5.1:1234
 #EXTINF:0 group-title="ES",La Sexta
-http://79.116.29.121:8069/udp/239.10.20.11:1234
+http://90.163.85.113:8093/stream/21/index.m3u8
 #EXTINF:0 group-title="ES",La Séptima
 http://176.65.153.52:8401/play/a093/index.m3u8
 #EXTINF:0 group-title="ES",DKISS
@@ -691,11 +691,11 @@ http://79.116.29.121:8069/udp/239.10.20.49:1234
 #EXTINF:0 group-title="ES",24h
 https://lge-lgla2.otteravision.com/lge/lg24h/lg24h.m3u8
 #EXTINF:0 group-title="ES",mega
-http://79.116.29.121:8069/udp/239.10.20.42:1234
+http://90.163.85.113:8093/stream/11/index.m3u8
 #EXTINF:0 group-title="ES",neox
-http://79.116.29.121:8069/udp/239.10.20.13:1234
+http://90.163.85.113:8093/stream/22/index.m3u8
 #EXTINF:0 group-title="ES",nova
-http://79.116.29.121:8069/udp/239.10.20.14:1234
+http://90.163.85.113:8093/stream/23/index.m3u8
 #EXTINF:0 group-title="ES",Boing ES
 http://79.116.29.121:8069/udp/239.10.20.50:1234
 #EXTINF:0 group-title="ES",BOM Cine
@@ -1026,7 +1026,7 @@ http://41.205.93.154/BRAVO/mpegts
 #EXTINF:0 group-title="USA",NICKTOONS
 http://41.205.93.154/NICKTOONS/mpegts
 #EXTINF:0,478
-http://41.205.93.154/ZEE-TV/mpegts
+http://38.19.47.142:2232/stream/37/index.m3u8
 #EXTINF:0 group-title="World",MTV Global
 http://85.14.32.26:8800/udp/239.100.10.67:5000
 #EXTINF:0 group-title="World",MTV Germany
