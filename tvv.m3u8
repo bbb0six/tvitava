@@ -283,14 +283,14 @@ http://102.129.186.182:81/la7d/index.m3u8
 http://102.129.186.182:81/realtime/index.m3u8
 #EXTINF:0 group-title="IT",DMAX IT
 http://102.129.186.182:81/dmax/index.m3u8
-#EXTINF:0 group-title="V",113
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
-#EXTINF:0 group-title="V",114
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
+#EXTINF:0 group-title="IT",Discovery IT
+http://102.129.186.182:81/discovery/index.m3u8
+#EXTINF:0 group-title="IT",Giallo
+http://102.129.186.182:81/giallo/index.m3u8
 #EXTINF:0 group-title="V",115
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
 #EXTINF:0 group-title="V",116
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
 #EXTINF:0 group-title="News",Class CNBC IT
 https://amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:0 group-title="News",Class Moda
@@ -1025,16 +1025,16 @@ https://tvsen6.aynaott.com/bloombergtv/index.m3u8
 http://41.205.93.154/BRAVO/mpegts
 #EXTINF:0 group-title="USA",NICKTOONS
 http://41.205.93.154/NICKTOONS/mpegts
-#EXTINF:0,478
-http://38.19.47.142:2232/stream/37/index.m3u8
 #EXTINF:0 group-title="World",MTV Global
 http://85.14.32.26:8800/udp/239.100.10.67:5000
 #EXTINF:0 group-title="World",MTV Germany
 http://90.183.52.46:4000/play/a045/index.m3u8
 #EXTINF:0 group-title="World",MTV France
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
+#EXTINF:0 group-title="World",MTV España
+http://185.56.180.254:54545/udp/239.1.1.101:1234
 #EXTINF:0 group-title="World",MTV Latino
-http://45.181.121.85:25461/test/test/115
+http://38.19.47.142:2232/stream/37/index.m3u8
 #EXTINF:0 group-title="World",Canal 13
 http://45.235.37.226/canal13hd/index.m3u8
 #EXTINF:0 group-title="World",NTN24
@@ -1401,7 +1401,7 @@ http://185.9.2.18/chid_218/index.m3u8
 #EXTINF:-1 group-title="World",TV2 Algeria
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 group-title="World",665
-http://176.65.153.54:8041/play/a06o/index.m3u8
+http://45.181.121.85:25461/test/test/115
 #EXTINF:0 group-title="Music",Viva Russia
 https://hls.goodgame.ru/hls/180805.m3u8
 #EXTINF:0 group-title="Music",Eska TV HD
@@ -1513,7 +1513,7 @@ http://77.85.236.219:6061/play/Diema_Sport_3_HD/index.m3u8
 #EXTINF:0 group-title="test",720
 http://77.85.236.219:6061/play/Diema_Sport_HD/index.m3u8
 #EXTINF:0 group-title="test",721
-https://jmp2.uk/stvp-IT1000002TG
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8
 #EXTINF:0 group-title="test",722
 https://jmp2.uk/stvp-IT800003V4
 #EXTINF:0 group-title="test",723
@@ -1595,7 +1595,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnew
 #EXTINF:0,759
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/t18/t18-dm.m3u8
 #EXTINF:0,760
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8
+http://217.75.211.255:4022/udp/239.250.5.135:1234
 #EXTINF:0,761
 http://85.14.32.26:8800/udp/239.100.10.23:5000
 #EXTINF:0,762
