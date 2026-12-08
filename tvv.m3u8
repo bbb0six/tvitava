@@ -398,8 +398,13 @@ http://90.183.52.46:4000/play/a01w/index.m3u8
 https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
 #EXTINF:0 group-title="AT",ORF 2
 http://88.212.7.14/live/test_orf_zwei_tizen/playlist.m3u8
-#EXTINF:0 group-title="DE",Tele 5
-https://s6.hopslan.com/tele5X/index.m3u8
+#EXTINF:0 group-title="test",170
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1c7f3d4aadc504459a12bbd3bbd62944:efa707a9f828120b4c9807be11755e65
+#KODIPROP:inputstream.adaptive.license_key=7a53ee1bd88c5d9bbf9f0769d9feaa9f:88574801b89f422e6e092f9c1379e8ab
+#KODIPROP:inputstream.adaptive.license_key=03eb8d334a2055489e14cdb18c29ceb4:c35886f2ef9d2bbd9ca9c08172ca2107
+#KODIPROP:inputstream.adaptive.license_key=b6a904f4be2556a791d7e8b556c17351:5f51915595e204654422ece1cf7f5949
+https://fl-003.live.p7s1video.net/d25fcd73/t_003/servustv-at/cenc-default.m3u8
 #EXTINF:0 group-title="DE",Das Erste
 http://88.212.7.14/live/test_ard_avc_25p/playlist.m3u8
 #EXTINF:0 group-title="DE",ZDF
@@ -428,12 +433,12 @@ http://88.212.7.14/live/test_super_rtl_tizen/playlist.m3u8
 http://88.212.7.14/live/test_vox_tizen/playlist.m3u8
 #EXTINF:0 group-title="DE",NITRO
 http://88.212.7.14/live/test_rtl_nitro_tizen/playlist.m3u8
+#EXTINF:0 group-title="DE",Tele 5
+http://90.183.52.46:4000/play/a04d/index.m3u8
 #EXTINF:0 group-title="DE",ZDFinfo
 http://90.183.52.46:4000/play/a05k/index.m3u8
 #EXTINF:0 group-title="DE",ZDFneo
 http://90.183.52.46:4000/play/a05l/index.m3u8
-#EXTINF:0 group-title="DE",Pro7Maxx
-http://90.183.52.46:4000/play/a03l/index.m3u8
 #EXTINF:0 group-title="DE",KIKA
 http://88.212.7.14/live/test_kika_tizen/playlist.m3u8
 #EXTINF:0 group-title="DE",WELT
@@ -707,7 +712,7 @@ http://79.116.29.121:8069/udp/239.10.20.59:1234
 #EXTINF:0 group-title="ES",Star TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
 #EXTINF:0 group-title="ES",TVE Int EU
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
 #EXTINF:0 group-title="PT",RTP 1
 http://50.7.120.34:8080/RTP_1/index.m3u8
 #EXTINF:0 group-title="PT",TVI
@@ -715,11 +720,11 @@ http://50.7.120.34:8080/TVI/index.m3u8
 #EXTINF:0 group-title="BG",BNT 1 BG
 http://85.11.189.178:8080/BNT1HD/index.m3u8
 #EXTINF:0 group-title="BG",BNT 2 BG
-http://85.14.32.26:8800/udp/239.100.10.25:5000
+http://84.54.128.52:9999/BNT2
 #EXTINF:0 group-title="BG",BNT 3 BG
 http://85.11.189.178:8080/BNTHD/index.m3u8
 #EXTINF:0 group-title="BG",BNT 4 BG
-http://85.14.32.26:8800/udp/239.100.10.26:5000
+http://213.91.179.28:8000/play/a04u
 #EXTINF:0 group-title="BG",bTV BG
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:0 group-title="HR",HRT 1 HR
@@ -1025,8 +1030,8 @@ https://tvsen6.aynaott.com/bloombergtv/index.m3u8
 http://41.205.93.154/BRAVO/mpegts
 #EXTINF:0 group-title="USA",NICKTOONS
 http://41.205.93.154/NICKTOONS/mpegts
-#EXTINF:0 group-title="World",MTV Global
-http://85.14.32.26:8800/udp/239.100.10.67:5000
+#EXTINF:0 group-title="World",MTV Polska
+http://46.149.222.219:18002/mtvpolskahd
 #EXTINF:0 group-title="World",MTV Germany
 http://90.183.52.46:4000/play/a045/index.m3u8
 #EXTINF:0 group-title="World",MTV France
@@ -1597,7 +1602,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/t18
 #EXTINF:0,760
 http://217.75.211.255:4022/udp/239.250.5.135:1234
 #EXTINF:0,761
-http://85.14.32.26:8800/udp/239.100.10.23:5000
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8
 #EXTINF:0,762
 http://85.14.32.26:8800/udp/239.100.10.22:5000
 #EXTINF:0,763
