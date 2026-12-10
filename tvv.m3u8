@@ -391,20 +391,15 @@ https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8
 https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66074&cntr=0
 #EXTINF:0 group-title="Regionali",Antenna 3
 https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66075&cntr=0
-#EXTINF:0 group-title="DE",ONE
-http://90.183.52.46:4000/play/a01w/index.m3u8
+#EXTINF:0 group-title="Regionali",Milanow
+https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66076&cntr=0
 #EXTINF:0 group-title="AT",ORF 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36
 https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
 #EXTINF:0 group-title="AT",ORF 2
 http://88.212.7.14/live/test_orf_zwei_tizen/playlist.m3u8
-#EXTINF:0 group-title="test",170
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1c7f3d4aadc504459a12bbd3bbd62944:efa707a9f828120b4c9807be11755e65
-#KODIPROP:inputstream.adaptive.license_key=7a53ee1bd88c5d9bbf9f0769d9feaa9f:88574801b89f422e6e092f9c1379e8ab
-#KODIPROP:inputstream.adaptive.license_key=03eb8d334a2055489e14cdb18c29ceb4:c35886f2ef9d2bbd9ca9c08172ca2107
-#KODIPROP:inputstream.adaptive.license_key=b6a904f4be2556a791d7e8b556c17351:5f51915595e204654422ece1cf7f5949
-https://fl-003.live.p7s1video.net/d25fcd73/t_003/servustv-at/cenc-default.m3u8
+#EXTINF:0 group-title="DE",ONE
+http://90.183.52.46:4000/play/a01w/index.m3u8
 #EXTINF:0 group-title="DE",Das Erste
 http://88.212.7.14/live/test_ard_avc_25p/playlist.m3u8
 #EXTINF:0 group-title="DE",ZDF
@@ -755,21 +750,21 @@ http://79.101.50.1:10102
 #EXTINF:0 group-title="RS",B92 RS
 http://79.101.50.1:10106
 #EXTINF:0 group-title="RO",TVR 1
-https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
+https://allinonereborn2.online/xc/index.php?id=262407
 #EXTINF:0 group-title="RO",TVR 2
-https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
+https://allinonereborn2.online/xc/index.php?id=262409
 #EXTINF:0 group-title="RO",TVR 3
-https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
+https://allinonereborn2.online/xc/index.php?id=262426
 #EXTINF:-1 group-title="RO",ProTV RO
-http://89.44.231.73:7000/protv
-#EXTINF:-1 group-title="RO",Antena1 RO
-http://89.44.231.73:7000/antena1
-#EXTINF:-1 group-title="RO",Antena3 RO
-http://89.44.231.73:7000/antena3
+https://allinonereborn2.online/xc/index.php?id=262420
 #EXTINF:-1 group-title="RO",PrimaTV RO
-http://89.44.231.73:7000/primatv
+https://allinonereborn2.online/xc/index.php?id=262378
+#EXTINF:-1 group-title="RO",Antena1 RO
+https://allinonereborn2.online/xc/index.php?id=262294
+#EXTINF:-1 group-title="RO",Antena3 RO
+https://allinonereborn2.online/xc/index.php?id=262299
 #EXTINF:-1 group-title="RO",Digi24 RO
-http://89.44.231.73:7000/digi24hd
+https://allinonereborn2.online/xc/index.php?id=262322
 #EXTINF:0 group-title="PL",TVP1 PL
 http://176.65.153.11:5003/play/a014/index.m3u8
 #EXTINF:-1 group-title="CH",TVM3 CH
@@ -934,8 +929,8 @@ http://23.237.104.27:8080/USA_LMN/index.m3u8
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:0 group-title="USA",Nickelodeon US
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
-#EXTINF:0 group-title="USA",ABC News
-https://aegis-cloudfront-1.tubi.video/d6cbb0de-68e4-4f3b-82f9-bf5d526e0bde/index.m3u8
+#EXTINF:0 group-title="USA",Paramount US
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:0 group-title="USA",NBC News
 https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 #EXTINF:0 group-title="USA",CBS News
@@ -964,8 +959,8 @@ http://23.237.104.106:8080/USA_CMT/index.m3u8
 http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:0 group-title="USA",MTV LIVE
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
-#EXTINF:0 group-title="USA",Paramount
-http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:0 group-title="USA",MTV Classic
+https://allinonereborn2.online/xc/index.php?id=1104233
 #EXTINF:0 group-title="USA",Revolt
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:0 group-title="USA",NAT GEO
@@ -1600,13 +1595,13 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnew
 #EXTINF:0,759
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/t18/t18-dm.m3u8
 #EXTINF:0,760
-http://217.75.211.255:4022/udp/239.250.5.135:1234
-#EXTINF:0,761
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8
+#EXTINF:0,761
+https://allinonereborn2.online/xc/index.php?id=261964
 #EXTINF:0,762
-http://85.14.32.26:8800/udp/239.100.10.22:5000
+https://allinonereborn2.online/xc/index.php?id=261956
 #EXTINF:0,763
-http://85.14.32.26:8800/udp/239.100.10.210:5000
+https://allinonereborn2.online/xc/index.php?id=261954
 #EXTINF:0,764
 http://84.54.128.52:9999/BNT2
 #EXTINF:0,765
