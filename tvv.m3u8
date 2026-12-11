@@ -927,10 +927,10 @@ http://23.237.104.27:8080/USA_FXX/index.m3u8
 http://23.237.104.27:8080/USA_LMN/index.m3u8
 #EXTINF:0 group-title="USA",NFL Network
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
-#EXTINF:0 group-title="USA",Nickelodeon US
+#EXTINF:0 group-title="USA",Nickelodeon
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
-#EXTINF:0 group-title="USA",Paramount US
-http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:0 group-title="USA",Hallmark
+http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
 #EXTINF:0 group-title="USA",NBC News
 https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 #EXTINF:0 group-title="USA",CBS News
@@ -959,8 +959,8 @@ http://23.237.104.106:8080/USA_CMT/index.m3u8
 http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:0 group-title="USA",MTV LIVE
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
-#EXTINF:0 group-title="USA",MTV Classic
-https://allinonereborn2.online/xc/index.php?id=1104233
+#EXTINF:0 group-title="USA",Paramount
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:0 group-title="USA",Revolt
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:0 group-title="USA",NAT GEO
