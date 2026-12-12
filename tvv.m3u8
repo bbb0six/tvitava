@@ -479,7 +479,7 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
 #EXTINF:0 group-title="FR",W9
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 #EXTINF:0 group-title="FR",TMC
-http://51.255.167.118/live/testlivestream/testlivestream/13.ts
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
 #EXTINF:0 group-title="FR",TFX
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 #EXTINF:0 group-title="FR",Gulli
