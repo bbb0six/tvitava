@@ -289,11 +289,11 @@ http://102.129.186.182:81/discovery/index.m3u8
 http://102.129.186.182:81/giallo/index.m3u8
 #EXTINF:0 group-title="IT",La 5
 http://102.129.186.182:81/la5/index.m3u8
-#EXTINF:0 group-title="V",116
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
+#EXTINF:0 group-title="IT",Top Crime
+http://102.129.186.182:81/topcrime/index.m3u8
 #EXTINF:0 group-title="News",Class CNBC IT
 https://amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
-#EXTINF:0 group-title="News",Class Moda
+#EXTINF:0 group-title="News",Class TV Moda
 http://90.183.52.46:4000/play/a060/index.m3u8
 #EXTINF:0 group-title="News",Euronews EN
 http://88.212.7.14/live/test_euronews/playlist.m3u8
@@ -750,11 +750,11 @@ http://79.101.50.1:10102
 #EXTINF:0 group-title="RS",B92 RS
 http://79.101.50.1:10106
 #EXTINF:0 group-title="RO",TVR 1
-https://allinonereborn2.online/xc/index.php?id=262407
+https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
 #EXTINF:0 group-title="RO",TVR 2
-https://allinonereborn2.online/xc/index.php?id=262409
+https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
 #EXTINF:0 group-title="RO",TVR 3
-https://allinonereborn2.online/xc/index.php?id=262426
+https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
 #EXTINF:-1 group-title="RO",ProTV RO
 https://allinonereborn2.online/xc/index.php?id=262420
 #EXTINF:-1 group-title="RO",PrimaTV RO
@@ -1025,8 +1025,8 @@ https://tvsen6.aynaott.com/bloombergtv/index.m3u8
 http://41.205.93.154/BRAVO/mpegts
 #EXTINF:0 group-title="USA",NICKTOONS
 http://41.205.93.154/NICKTOONS/mpegts
-#EXTINF:0 group-title="World",MTV Polska
-http://46.149.222.219:18002/mtvpolskahd
+#EXTINF:0 group-title="World",MTV Global
+http://77.85.236.219:6061/play/MTV/index.m3u8
 #EXTINF:0 group-title="World",MTV Germany
 http://90.183.52.46:4000/play/a045/index.m3u8
 #EXTINF:0 group-title="World",MTV France
