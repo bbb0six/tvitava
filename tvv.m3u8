@@ -387,12 +387,12 @@ https://tntv.fluid.stream/TrentinoTV/livestream/master.m3u8
 https://64b16f23efbee.streamlock.net/tv33tn/tv33tn/playlist.m3u8
 #EXTINF:0 group-title="Regionali",RTTR
 https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8
-#EXTINF:0 group-title="Regionali",Telelombardia
-https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66074&cntr=0
-#EXTINF:0 group-title="Regionali",Antenna 3
-https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66075&cntr=0
-#EXTINF:0 group-title="Regionali",Milanow
-https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66076&cntr=0
+#EXTINF:0 group-title="V",Telelombardia
+https://streamcdnm15-cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/byRasW9zKG7M/master.m3u8
+#EXTINF:0 group-title="V",Antenna 3
+https://streamcdnm15-69d13b8719f84a4ab08d78fb55835c83.msvdn.net/live/S18560563/efjhfc0brANp/master.m3u8
+#EXTINF:0 group-title="V",Milanow
+https://streamcdng18-4d8f8670a1d64cfeb09f6badc720133f.msvdn.net/live/S12411420/04D5839Y75DK/master.m3u8
 #EXTINF:0 group-title="AT",ORF 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36
 https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
