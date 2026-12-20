@@ -31,18 +31,14 @@ http://102.129.186.182:81/rsi1/index.m3u8
 #EXTINF:0 group-title="CH",RSI La2
 http://102.129.186.182:81/rsi2/index.m3u8
 #EXTINF:-1 group-title="CH",RTS 1
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
+http://176.65.153.57:5002/play/a06k/index.m3u8
 #EXTINF:-1 group-title="CH",RTS 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36
 http://176.65.153.57:5002/play/a06l/index.m3u8
 #EXTINF:-1 group-title="CH",SRF 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36
 http://176.65.153.57:5002/play/a06i/index.m3u8
 #EXTINF:-1 group-title="CH",SRF 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36
 http://176.65.153.57:5002/play/a06j/index.m3u8
 #EXTINF:-1 group-title="CH",SRF INFO
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36
 http://176.65.153.57:5002/play/a06n/index.m3u8
 #EXTINF:-1 group-title="CH",Teleticino
 https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
@@ -667,13 +663,13 @@ https://lge-lgla2.otteravision.com/lge/lgla1/lgla1.m3u8
 #EXTINF:0 group-title="ES",La 2
 https://lge-lgla2.otteravision.com/lge/lgla2/lgla2.m3u8
 #EXTINF:0 group-title="ES",Antena 3
-http://79.116.29.121:8069/udp/239.10.20.9:1234
+http://90.163.85.113:8093/stream/20/index.m3u8
 #EXTINF:0 group-title="ES",Cuatro
-http://79.116.29.121:8069/udp/239.250.5.2:1234
+http://90.163.85.113:8093/stream/42/index.m3u8
 #EXTINF:0 group-title="ES",Telecinco
-http://79.116.29.121:8069/udp/239.250.5.1:1234
+http://90.163.85.113:8093/stream/41/index.m3u8
 #EXTINF:0 group-title="ES",La Sexta
-http://79.116.29.121:8069/udp/239.10.20.11:1234
+http://90.163.85.113:8093/stream/21/index.m3u8
 #EXTINF:0 group-title="ES",La Séptima
 http://176.65.153.52:8401/play/a093/index.m3u8
 #EXTINF:0 group-title="ES",DKISS
@@ -683,11 +679,11 @@ https://lge-lgla2.otteravision.com/lge/lgtdp/lgtdp.m3u8
 #EXTINF:0 group-title="ES",clan
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:0 group-title="ES",FDF
-http://79.116.29.121:8069/udp/239.250.5.3:1234
+http://90.163.85.113:8093/stream/39/index.m3u8
 #EXTINF:0 group-title="ES",Divinity
-http://79.116.29.121:8069/udp/239.250.5.4:1234
+http://90.163.85.113:8093/stream/40/index.m3u8
 #EXTINF:0 group-title="ES",Energy
-http://79.116.29.121:8069/udp/239.10.20.49:1234
+http://90.163.85.113:8093/stream/18/index.m3u8
 #EXTINF:0 group-title="ES",24h
 https://lge-lgla2.otteravision.com/lge/lg24h/lg24h.m3u8
 #EXTINF:0 group-title="ES",mega
@@ -698,10 +694,10 @@ http://79.116.29.121:8069/udp/239.10.20.13:1234
 http://79.116.29.121:8069/udp/239.10.20.14:1234
 #EXTINF:0 group-title="ES",Boing ES
 http://79.116.29.121:8069/udp/239.10.20.50:1234
-#EXTINF:0 group-title="ES",BOM Cine
-http://79.116.29.121:8069/udp/239.255.3.4:1234
-#EXTINF:0 group-title="ES",TeleMadrid
-http://79.116.29.121:8069/udp/239.255.3.1:1234
+#EXTINF:0 group-title="ES",BOM
+http://90.163.85.113:8093/stream/35/index.m3u8
+#EXTINF:0 group-title="ES",TEN
+http://176.65.153.52:8401/play/a096/index.m3u8
 #EXTINF:0 group-title="ES",8 Madrid
 http://79.116.29.121:8069/udp/239.10.20.59:1234
 #EXTINF:0 group-title="ES",Star TVE
@@ -783,8 +779,8 @@ https://edge16.vedge.infomaniak.com/livecast/ik:carac5/playlist.m3u8
 https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/index.m3u8
 #EXTINF:0 group-title="World",3cat info
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
-#EXTINF:0 group-title="Music",HIT TV
-http://79.116.29.121:8069/udp/239.10.20.62:1234
+#EXTINF:0 group-title="Music",Music Box UA
+http://194.213.121.1:4321/udp/228.0.2.96:1234
 #EXTINF:0 group-title="Music",2TV LT
 https://lnk5511.bstrm.net/live/687e3ff1679c8d4d68fab6c5/hd/manifest.mpd
 #EXTINF:0 group-title="Music",360 TuneBox
@@ -1092,21 +1088,21 @@ http://91.205.196.7:8000/play/a02z
 #EXTINF:0 group-title="s",510
 http://91.205.196.7:8000/play/a030
 #EXTINF:0 group-title="s",511
-http://79.124.49.162:15027
+http://213.91.179.28:8000/play/a0as
 #EXTINF:0 group-title="s",512
-http://79.124.49.162:15028
+http://213.91.179.28:8000/play/a0at
 #EXTINF:0 group-title="s",513
-http://79.124.49.162:15029
+http://213.91.179.28:8000/play/a0ar
 #EXTINF:0 group-title="s",514
-http://79.124.49.162:15030
+http://213.91.179.28:8000/play/a05n
 #EXTINF:0 group-title="s",515
-http://79.124.49.162:15023
+http://213.91.179.28:8000/play/a06q
 #EXTINF:0 group-title="s",516
-http://79.124.49.162:15024
+http://213.91.179.28:8000/play/a08e
 #EXTINF:0 group-title="s",517
-http://79.124.49.162:15025
+http://213.91.179.28:8000/play/a08f
 #EXTINF:0 group-title="s",518
-http://79.124.49.162:15026
+http://213.91.179.28:8000/play/a04a
 #EXTINF:0 group-title="s",519
 http://195.250.89.111:490/play/a02x/index.m3u8
 #EXTINF:0 group-title="s",520
@@ -1116,7 +1112,7 @@ http://45.235.37.226/espnhd/index.m3u8
 #EXTINF:-1 group-title="s",522
 http://45.235.37.226/espn2hd/index.m3u8
 #EXTINF:-1 group-title="s",523
-http://216.106.179.7:8080/ESPN3HD/index.m3u8
+http://45.235.37.226/espn3hd/index.m3u8
 #EXTINF:-1 group-title="s",524
 http://216.106.179.7:8080/ESPN4HD/index.m3u8
 #EXTINF:-1 group-title="s",525
@@ -1333,14 +1329,14 @@ http://88.212.7.14/live/tv2_kids/index.m3u8
 http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 group-title="World",UA Pershyi
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
+#EXTINF:-1 group-title="World",UA Kultura
+http://194.213.121.1:4321/udp/228.0.0.141:1234
 #EXTINF:0 group-title="World",NRK 1 NO
 http://185.19.191.171:8090/NRK1/index.m3u8
 #EXTINF:0 group-title="World",RTÉ ONE IE
 http://41.180.140.146:4200/bysid/2101
 #EXTINF:-1 group-title="World",ERT 1 GR
 http://176.65.153.4:8301/play/a05x/index.m3u8
-#EXTINF:-1 group-title="World",ERT 2 GR
-http://176.65.153.4:8301/play/a05f/index.m3u8
 #EXTINF:0 group-title="IL",i24news EN
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:0 group-title="IL",i24news FR
@@ -1402,14 +1398,14 @@ http://185.9.2.18/chid_218/index.m3u8
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 group-title="World",665
 http://45.181.121.85:25461/test/test/115
-#EXTINF:0 group-title="Music",Viva Russia
+#EXTINF:-1 group-title="World",666
 https://hls.goodgame.ru/hls/180805.m3u8
 #EXTINF:-1 group-title="World",667
 http://46.149.222.219:18002/eskatvhd
 #EXTINF:-1 group-title="World",668
 http://46.149.222.219:18002/eskatvextrahd
 #EXTINF:-1 group-title="World",669
-http://46.149.222.219:18002/eskarocktv
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs18
 #EXTINF:0 group-title="Music",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="RU",01 ПЕРВЫЙ КАНАЛ
@@ -1471,7 +1467,7 @@ https://rt-fra.rttv.com/live/rtarab/playlist.m3u8
 #EXTINF:-1 group-title="RU",RT Doc
 https://rt-fra.rttv.com/live/rtdoc/playlist.m3u8
 #EXTINF:-1 group-title="RU",Shanson TV
-http://91.205.196.7:8000/play/a01w
+https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/0864eaf681b5b554dd4814d8ad919378--shansontv--shansontv.sdp--tracks-v1a1--mono.m3u8?hls_proxy_host=57d85db82b1307a23c407e73975202c1
 #EXTINF:0 group-title="test",701
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",702
@@ -1497,7 +1493,7 @@ http://176.65.153.57:5002/play/a06o
 #EXTINF:0 group-title="test",712
 http://176.65.153.57:5002/play/a06p
 #EXTINF:0 group-title="test",713
-http://176.65.153.57:5002/play/a06k
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",714
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/das_erste/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",715
