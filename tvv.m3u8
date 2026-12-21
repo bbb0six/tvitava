@@ -665,11 +665,11 @@ https://lge-lgla2.otteravision.com/lge/lgla2/lgla2.m3u8
 #EXTINF:0 group-title="ES",Antena 3
 http://90.163.85.113:8093/stream/20/index.m3u8
 #EXTINF:0 group-title="ES",Cuatro
-http://90.163.85.113:8093/stream/42/index.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
 #EXTINF:0 group-title="ES",Telecinco
-http://90.163.85.113:8093/stream/41/index.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
 #EXTINF:0 group-title="ES",La Sexta
-http://90.163.85.113:8093/stream/21/index.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
 #EXTINF:0 group-title="ES",La Séptima
 http://176.65.153.52:8401/play/a093/index.m3u8
 #EXTINF:0 group-title="ES",DKISS
@@ -678,28 +678,28 @@ http://176.65.153.52:8401/play/a094/index.m3u8
 https://lge-lgla2.otteravision.com/lge/lgtdp/lgtdp.m3u8
 #EXTINF:0 group-title="ES",clan
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
-#EXTINF:0 group-title="ES",FDF
-http://90.163.85.113:8093/stream/39/index.m3u8
+#EXTINF:0 group-title="ES",Boing ES
+http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8
 #EXTINF:0 group-title="ES",Divinity
-http://90.163.85.113:8093/stream/40/index.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8
 #EXTINF:0 group-title="ES",Energy
-http://90.163.85.113:8093/stream/18/index.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
 #EXTINF:0 group-title="ES",24h
 https://lge-lgla2.otteravision.com/lge/lg24h/lg24h.m3u8
 #EXTINF:0 group-title="ES",mega
-http://79.116.29.121:8069/udp/239.10.20.42:1234
+http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
 #EXTINF:0 group-title="ES",neox
-http://79.116.29.121:8069/udp/239.10.20.13:1234
-#EXTINF:0 group-title="ES",nova
-http://79.116.29.121:8069/udp/239.10.20.14:1234
-#EXTINF:0 group-title="ES",Boing ES
-http://79.116.29.121:8069/udp/239.10.20.50:1234
-#EXTINF:0 group-title="ES",BOM
-http://90.163.85.113:8093/stream/35/index.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
+#EXTINF:0 group-title="ES",BOM Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+#EXTINF:0 group-title="ES",Squirrel 1
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:0 group-title="ES",Squirrel 2
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:0 group-title="ES",TEN
 http://176.65.153.52:8401/play/a096/index.m3u8
-#EXTINF:0 group-title="ES",8 Madrid
-http://79.116.29.121:8069/udp/239.10.20.59:1234
+#EXTINF:0 group-title="ES",_
+https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 #EXTINF:0 group-title="ES",Star TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
 #EXTINF:0 group-title="ES",TVE Int EU
