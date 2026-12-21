@@ -689,16 +689,16 @@ https://lge-lgla2.otteravision.com/lge/lg24h/lg24h.m3u8
 http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
 #EXTINF:0 group-title="ES",neox
 http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
-#EXTINF:0 group-title="ES",BOM Cine
-https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:0 group-title="ES",Squirrel 1
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 #EXTINF:0 group-title="ES",Squirrel 2
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+#EXTINF:0 group-title="ES",BOM Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:0 group-title="ES",TEN
 http://176.65.153.52:8401/play/a096/index.m3u8
 #EXTINF:0 group-title="ES",_
-https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
+http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
 #EXTINF:0 group-title="ES",Star TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
 #EXTINF:0 group-title="ES",TVE Int EU
@@ -1488,27 +1488,27 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/tgcom24/live.livx/playlist.
 #EXTINF:0 group-title="test",710
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",711
-http://176.65.153.57:5002/play/a06o
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-uno/index.m3u8
 #EXTINF:0 group-title="test",712
-http://176.65.153.57:5002/play/a06p
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-due/index.m3u8
 #EXTINF:0 group-title="test",713
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-collection/index.m3u8
 #EXTINF:0 group-title="test",714
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/das_erste/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-family/index.m3u8
 #EXTINF:0 group-title="test",715
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-action/index.m3u8
 #EXTINF:0 group-title="test",716
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-suspense/index.m3u8
 #EXTINF:0 group-title="test",717
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
 #EXTINF:0 group-title="test",718
-http://77.85.236.219:6061/play/Diema_Sport_2_HD/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
 #EXTINF:0 group-title="test",719
-http://77.85.236.219:6061/play/Diema_Sport_3_HD/index.m3u8
+http://176.65.153.57:5002/play/a06o
 #EXTINF:0 group-title="test",720
-http://77.85.236.219:6061/play/Diema_Sport_HD/index.m3u8
+http://176.65.153.57:5002/play/a06p
 #EXTINF:0 group-title="test",721
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",722
 https://jmp2.uk/stvp-IT800003V4
 #EXTINF:0 group-title="test",723
@@ -1586,7 +1586,7 @@ https://5eb46ec-rbm-hilv-fsly.cdn.redbee.live/L6/8e2b4270/9fc956ca.isml/.mpd
 #EXTINF:0,757
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cstar-dm.m3u8
 #EXTINF:0,758
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8
 #EXTINF:0,759
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/t18/t18-dm.m3u8
 #EXTINF:0,760
