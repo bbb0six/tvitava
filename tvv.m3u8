@@ -1085,7 +1085,7 @@ http://186.148.196.250:81/play/a0cx/index.m3u8
 #EXTINF:0 group-title="s",509
 http://edge02.cdn.omxx.net/live/it/it/unit/eurosport-1/index.m3u8
 #EXTINF:0 group-title="s",510
-http://91.205.196.7:8000/play/a030
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
 #EXTINF:0 group-title="s",511
 http://213.91.179.28:8000/play/a0as
 #EXTINF:0 group-title="s",512
@@ -1103,9 +1103,9 @@ http://213.91.179.28:8000/play/a08f
 #EXTINF:0 group-title="s",518
 http://213.91.179.28:8000/play/a04a
 #EXTINF:0 group-title="s",519
-http://195.250.89.111:490/play/a02x/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
 #EXTINF:0 group-title="s",520
-http://195.250.89.111:490/play/a02y/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-calcio/index.m3u8
 #EXTINF:-1 group-title="s",521
 http://45.235.37.226/espnhd/index.m3u8
 #EXTINF:-1 group-title="s",522
