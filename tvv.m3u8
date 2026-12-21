@@ -271,8 +271,7 @@ http://102.129.186.182:81/la7/index.m3u8
 #EXTINF:0 group-title="IT",TV8 HD
 http://102.129.186.182:81/tv8/index.m3u8
 #EXTINF:-1 group-title="IT",NOVE HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36
-http://nocable.cc:8080/88064703/88064703/266406
+http://edge02.cdn.omxx.net/live/it/it/unit/nove/index.m3u8
 #EXTINF:0 group-title="IT",LA7Cinema HD
 http://102.129.186.182:81/la7d/index.m3u8
 #EXTINF:0 group-title="IT",Real Time IT
@@ -283,10 +282,10 @@ http://102.129.186.182:81/dmax/index.m3u8
 http://102.129.186.182:81/discovery/index.m3u8
 #EXTINF:0 group-title="IT",Giallo
 http://102.129.186.182:81/giallo/index.m3u8
-#EXTINF:0 group-title="IT",La 5
-http://102.129.186.182:81/la5/index.m3u8
-#EXTINF:0 group-title="IT",Top Crime
-http://102.129.186.182:81/topcrime/index.m3u8
+#EXTINF:0 group-title="IT",Boing Plus
+http://edge02.cdn.omxx.net/live/it/it/unit/boing-plus/index.m3u8
+#EXTINF:0 group-title="IT",Nickelodeon IT
+http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8
 #EXTINF:0 group-title="News",Class CNBC IT
 https://amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:0 group-title="News",Class TV Moda
@@ -521,21 +520,21 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.
 #EXTINF:0 group-title="UK",BBC Two
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 #EXTINF:0 group-title="UK",ITV 1
-http://88.24.158.226:4028/bysid/1004
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 #EXTINF:0 group-title="UK",Channel 4
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:0 group-title="UK",Channel 5
-http://176.65.153.4:4003/play/a06m/index.m3u8
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 #EXTINF:0 group-title="UK",ITV 2
 http://185.19.191.171:8090/ITV2/index.m3u8
 #EXTINF:0 group-title="UK",ITV 3
-http://176.65.153.4:4004/play/a07o/index.m3u8
+http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+#EXTINF:0 group-title="UK",ITV 4
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #EXTINF:0 group-title="UK",BBC 3
 http://176.65.153.4:4001/play/a08p/index.m3u8
 #EXTINF:0 group-title="UK",BBC 4
 http://88.24.158.226:4028/bysid/1003
-#EXTINF:0 group-title="UK",ITV 4
-http://176.65.153.4:4004/play/a07j/index.m3u8
 #EXTINF:0 group-title="V",Rete Oro
 https://5926fc9c7c5b2.streamlock.net/9094/9094/playlist.m3u8
 #EXTINF:0 group-title="V",Sicilia 242
@@ -671,7 +670,7 @@ http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
 #EXTINF:0 group-title="ES",La Sexta
 http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
 #EXTINF:0 group-title="ES",La Séptima
-http://176.65.153.52:8401/play/a093/index.m3u8
+https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 #EXTINF:0 group-title="ES",DKISS
 http://176.65.153.52:8401/play/a094/index.m3u8
 #EXTINF:0 group-title="ES",tdp
@@ -1021,8 +1020,8 @@ https://tvsen6.aynaott.com/bloombergtv/index.m3u8
 http://41.205.93.154/BRAVO/mpegts
 #EXTINF:0 group-title="USA",NICKTOONS
 http://41.205.93.154/NICKTOONS/mpegts
-#EXTINF:0 group-title="test",_
-http://185.56.180.254:54545/udp/239.1.1.101:1234
+#EXTINF:0 group-title="World",MTV UK
+http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #EXTINF:0 group-title="World",MTV Global
 http://77.85.236.219:6061/play/MTV/index.m3u8
 #EXTINF:0 group-title="World",MTV Germany
@@ -1030,7 +1029,7 @@ http://90.183.52.46:4000/play/a045/index.m3u8
 #EXTINF:0 group-title="World",MTV France
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:0 group-title="World",MTV Latino
-http://38.19.47.142:2232/stream/37/index.m3u8
+http://179.1.146.22:8000/play/a0bp
 #EXTINF:0 group-title="World",Canal 13
 http://45.235.37.226/canal13hd/index.m3u8
 #EXTINF:0 group-title="World",NTN24
@@ -1084,7 +1083,7 @@ http://186.148.196.250:81/play/a04i/index.m3u8
 #EXTINF:0 group-title="s",508
 http://186.148.196.250:81/play/a0cx/index.m3u8
 #EXTINF:0 group-title="s",509
-http://91.205.196.7:8000/play/a02z
+http://edge02.cdn.omxx.net/live/it/it/unit/eurosport-1/index.m3u8
 #EXTINF:0 group-title="s",510
 http://91.205.196.7:8000/play/a030
 #EXTINF:0 group-title="s",511
@@ -1367,6 +1366,33 @@ https://n-121-7.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/pla
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="World",AZTV
 http://185.129.1.242:80/aztv/mpegts
+#EXTINF:0 group-title="AL",RTSH 1
+http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8
+#EXTINF:0 group-title="AL",RTSH 2
+http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8
+#EXTINF:0 group-title="AL",RTSH 3
+http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_24/index.m3u8
+#EXTINF:0 group-title="AL",Klan
+http://edge02.cdn.omxx.net/live/al/al/unit/klan/index.m3u8
+#EXTINF:0 group-title="AL",Top Channel
+http://edge02.cdn.omxx.net/live/al/al/unit/top_channel/index.m3u8
+#EXTINF:0 group-title="AL",Klan Plus
+http://edge02.cdn.omxx.net/live/al/al/unit/klan_plus/index.m3u8
+#EXTINF:0 group-title="AL",Vizion Plus
+https://tringliveviz.akamaized.net/delta/105/out/u/1220_1.m3u8
+#EXTINF:0 group-title="AL",News 24
+https://tv.balkanweb.com/news24/livestream/playlist.m3u8
+#EXTINF:0 group-title="AL",Ora News
+https://live1.mediadesk.al/oranews.m3u8
+#EXTINF:0 group-title="AL",CNA TV
+https://live1.mediadesk.al/cnatvlive.m3u8
+#EXTINF:0 group-title="AL",Syri TV
+https://stream.syritv.al/live/syritv/playlist.m3u8
+#EXTINF:0 group-title="AL",Scan Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+https://scantvstream.pdf-to-img.com/Digitalb/Admin01/Admin01/playlist.m3u8
+#EXTINF:0 group-title="AL",RTSH Muzikë
+http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_muzike/index.m3u8
 #EXTINF:0 group-title="World",Armenia 1
 https://amtv.tulixcdn.com/amtv2/am2abr/tracks-v1a1/mono.m3u8
 #EXTINF:0 group-title="World",Armenia 2
@@ -1377,35 +1403,8 @@ https://amtvusdvr.tulix.tv/am4abr/index.m3u8
 https://tv.cdn.xsg.ge/gpb-1tv/playlist.m3u8
 #EXTINF:0 group-title="World",Georgia 2
 https://tv.cdn.xsg.ge/gpb-2tv/playlist.m3u8
-#EXTINF:0 group-title="World",Syri TV Albania
-https://stream.syritv.al/live/syritv/playlist.m3u8
-#EXTINF:0 group-title="World",News 24 Albania
-https://tv.balkanweb.com/news24/livestream/playlist.m3u8
-#EXTINF:0 group-title="World",Ora News Albania
-https://live1.mediadesk.al/oranews.m3u8
-#EXTINF:0 group-title="World",CNA TV Albania
-https://live1.mediadesk.al/cnatvlive.m3u8
-#EXTINF:0 group-title="World",Scan Tv Albania
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-https://scantvstream.pdf-to-img.com/Digitalb/Admin01/Admin01/playlist.m3u8
 #EXTINF:0 group-title="World",ONE Malta
 https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/master.m3u8
-#EXTINF:-1 group-title="World",2M Monde
-https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
-#EXTINF:-1 group-title="World",2M Maroc
-http://185.9.2.18/chid_218/index.m3u8
-#EXTINF:-1 group-title="World",TV2 Algeria
-http://185.9.2.18/chid_347/index.m3u8
-#EXTINF:-1 group-title="World",665
-http://45.181.121.85:25461/test/test/115
-#EXTINF:-1 group-title="World",666
-https://hls.goodgame.ru/hls/180805.m3u8
-#EXTINF:-1 group-title="World",667
-http://46.149.222.219:18002/eskatvhd
-#EXTINF:-1 group-title="World",668
-http://46.149.222.219:18002/eskatvextrahd
-#EXTINF:-1 group-title="World",669
-http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs18
 #EXTINF:0 group-title="Music",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="RU",01 ПЕРВЫЙ КАНАЛ
@@ -1469,17 +1468,17 @@ https://rt-fra.rttv.com/live/rtdoc/playlist.m3u8
 #EXTINF:-1 group-title="RU",Shanson TV
 https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/0864eaf681b5b554dd4814d8ad919378--shansontv--shansontv.sdp--tracks-v1a1--mono.m3u8?hls_proxy_host=57d85db82b1307a23c407e73975202c1
 #EXTINF:0 group-title="test",701
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8
 #EXTINF:0 group-title="test",702
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_due/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8
 #EXTINF:0 group-title="test",703
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8
 #EXTINF:0 group-title="test",704
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rete-4/index.m3u8
 #EXTINF:0 group-title="test",705
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
 #EXTINF:0 group-title="test",706
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
 #EXTINF:0 group-title="test",707
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",708
@@ -1600,13 +1599,13 @@ http://nocable.cc:8080/88064703/88064703/266397
 http://nocable.cc:8080/88064703/88064703/266393
 #EXTINF:0,763
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36
-http://nocable.cc:8080/88064703/88064703/266392
-#EXTINF:0,764
-https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk-sat/index.m3u8
-#EXTINF:0,765
-https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
+http://45.181.121.85:25461/test/test/115
+#EXTINF:-1 group-title="World",2M Monde
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+#EXTINF:-1 group-title="World",2M Maroc
+http://185.9.2.18/chid_218/index.m3u8
 #EXTINF:0,766
-http://7.hls.gd/ch2093/index.m3u8?token=grish1989.v2_gq3ZqQKIU4FwfpSpsgDQSMHrHbv22dHHFKOHXQ8WI20H2ZAqt6XR-u1qlC4nb6T_tDz_VaOkOIm0aUo
+https://hls.goodgame.ru/hls/180805.m3u8
 #EXTINF:0,767
 http://11.hls.gd/ch2618/mono.m3u8?token=refael.v2_QEESu5n--YZdKx_1V2yg7hlg3G-pvqI5ox7nUQVnHRyhpvSHAVlggRUUZkRrhKbMT2CKzO9BUVM
 #EXTINF:0,768
