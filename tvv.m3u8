@@ -697,7 +697,7 @@ https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:0 group-title="ES",TEN
 http://176.65.153.52:8401/play/a096/index.m3u8
-#EXTINF:0 group-title="ES",_
+#EXTINF:0 group-title="ES",Nick ES
 http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
 #EXTINF:0 group-title="ES",Star TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
@@ -1476,7 +1476,7 @@ http://102.129.186.182:81/rai3/index.m3u8
 #EXTINF:0 group-title="test",704
 http://edge02.cdn.omxx.net/live/it/it/unit/rete-4/index.m3u8
 #EXTINF:0 group-title="test",705
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8?bitrate=692000&audioId=1&videoId=16
 #EXTINF:0 group-title="test",706
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u88
 #EXTINF:0 group-title="test",707
