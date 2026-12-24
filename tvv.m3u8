@@ -255,17 +255,17 @@ https://live03-col.msf.cdn.mediaset.net/live/ch-b9/b9-clr.isml/manifest_hr.mpd
 #EXTINF:-1 group-title="Rai",Rai 4K
 https://raievent10-elem-live.akamaized.net/hls/live/619189/raievent10/raievent10/playlist.m3u8
 #EXTINF:0 group-title="IT",Rai 1
-http://102.129.186.182:81/rai1/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8
 #EXTINF:0 group-title="IT",Rai 2
-http://102.129.186.182:81/rai2/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8
 #EXTINF:0 group-title="IT",Rai 3
-http://102.129.186.182:81/rai3/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8
 #EXTINF:0 group-title="IT",Rete 4
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rete-4/index.m3u8
 #EXTINF:0 group-title="IT",Canale 5
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
 #EXTINF:0 group-title="IT",Italia 1
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u88
+http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
 #EXTINF:0 group-title="IT",LA7 HD
 http://102.129.186.182:81/la7/index.m3u8
 #EXTINF:0 group-title="IT",TV8 HD
@@ -1468,17 +1468,17 @@ https://rt-fra.rttv.com/live/rtdoc/playlist.m3u8
 #EXTINF:-1 group-title="RU",Shanson TV
 https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/0864eaf681b5b554dd4814d8ad919378--shansontv--shansontv.sdp--tracks-v1a1--mono.m3u8?hls_proxy_host=57d85db82b1307a23c407e73975202c1
 #EXTINF:0 group-title="test",701
-http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8
+http://102.129.186.182:81/rai1/index.m3u8
 #EXTINF:0 group-title="test",702
-http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8
+http://102.129.186.182:81/rai2/index.m3u8
 #EXTINF:0 group-title="test",703
-http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8
+http://102.129.186.182:81/rai3/index.m3u8
 #EXTINF:0 group-title="test",704
-http://edge02.cdn.omxx.net/live/it/it/unit/rete-4/index.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",705
-http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",706
-http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u88
 #EXTINF:0 group-title="test",707
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8
 #EXTINF:0 group-title="test",708
