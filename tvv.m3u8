@@ -482,7 +482,7 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3
 #EXTINF:0 group-title="FR",BFM TV
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
 #EXTINF:0 group-title="FR",CNews
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=16
 #EXTINF:0 group-title="FR",LCI
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
 #EXTINF:0 group-title="FR",France Info
