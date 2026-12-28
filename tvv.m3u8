@@ -520,7 +520,7 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.
 #EXTINF:0 group-title="UK",BBC Two
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 #EXTINF:0 group-title="UK",ITV 1
-http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+http://94.130.33.171:8089/7/mpegts
 #EXTINF:0 group-title="UK",Channel 4
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:0 group-title="UK",Channel 5
@@ -531,10 +531,10 @@ http://185.19.191.171:8090/ITV2/index.m3u8
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 #EXTINF:0 group-title="UK",ITV 4
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
-#EXTINF:0 group-title="UK",BBC 3
-http://176.65.153.4:4001/play/a08p/index.m3u8
+#EXTINF:0 group-title="UK",Sky Mix
+http://94.130.33.171:8089/43/mpegts
 #EXTINF:0 group-title="UK",BBC 4
-http://88.24.158.226:4028/bysid/1003
+http://94.130.33.171:8089/34/mpegts
 #EXTINF:0 group-title="V",Rete Oro
 https://5926fc9c7c5b2.streamlock.net/9094/9094/playlist.m3u8
 #EXTINF:0 group-title="V",Sicilia 242
