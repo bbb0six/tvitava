@@ -393,8 +393,8 @@ https://streamcdng18-4d8f8670a1d64cfeb09f6badc720133f.msvdn.net/live/S12411420/0
 https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
 #EXTINF:0 group-title="AT",ORF 2
 http://88.212.7.14/live/test_orf_zwei_tizen/playlist.m3u8
-#EXTINF:0 group-title="DE",ONE
-http://90.183.52.46:4000/play/a01w/index.m3u8
+#EXTINF:0 group-title="DE",Phoenix
+http://90.183.52.46:4000/play/a01u/index.m3u8
 #EXTINF:0 group-title="DE",Das Erste
 http://88.212.7.14/live/test_ard_avc_25p/playlist.m3u8
 #EXTINF:0 group-title="DE",ZDF
@@ -848,7 +848,7 @@ http://88.212.7.14/live/test_tvp_polonia/playlist.m3u8
 http://88.212.7.14/live/1plus1_marathon/playlist.m3u8
 #EXTINF:0 group-title="World",1+1 International
 http://88.212.7.14/live/test_one_plus_one_int_tizen/playlist.m3u8
-#EXTINF:0 group-title="World",Kvartal TV
+#EXTINF:0 group-title="World",RAZ 3
 http://88.212.7.14/live/kvartal_tv/playlist.m3u8
 #EXTINF:0 group-title="World",Дім
 http://88.212.7.14/live/telekanal_dim/playlist.m3u8
@@ -1330,12 +1330,12 @@ http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 group-title="World",UA Kultura
 http://194.213.121.1:4321/udp/228.0.0.141:1234
+#EXTINF:-1 group-title="World",Armenia 1
+http://88.212.7.14/live/test_armenia/playlist.m3u8
 #EXTINF:0 group-title="World",NRK 1 NO
 http://185.19.191.171:8090/NRK1/index.m3u8
 #EXTINF:0 group-title="World",RTÉ ONE IE
 http://41.180.140.146:4200/bysid/2101
-#EXTINF:-1 group-title="World",ERT 1 GR
-http://176.65.153.4:8301/play/a05x/index.m3u8
 #EXTINF:0 group-title="IL",i24news EN
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:0 group-title="IL",i24news FR
@@ -1366,18 +1366,18 @@ https://n-121-7.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/pla
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="World",AZTV
 http://185.129.1.242:80/aztv/mpegts
-#EXTINF:0 group-title="AL",RTSH 1
-http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8
-#EXTINF:0 group-title="AL",RTSH 2
-http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8
-#EXTINF:0 group-title="AL",RTSH 3
-http://edge02.cdn.omxx.net/live/al/al/unit/rtsh_24/index.m3u8
-#EXTINF:0 group-title="AL",Klan
-http://edge02.cdn.omxx.net/live/al/al/unit/klan/index.m3u8
-#EXTINF:0 group-title="AL",Top Channel
-http://edge02.cdn.omxx.net/live/al/al/unit/top_channel/index.m3u8
-#EXTINF:0 group-title="AL",Klan Plus
-http://edge02.cdn.omxx.net/live/al/al/unit/klan_plus/index.m3u8
+#EXTINF:-1 group-title="GR",ERT 1
+http://176.65.153.4:8301/play/a05x/index.m3u8
+#EXTINF:-1 group-title="GR",ERT 2
+http://176.65.153.4:8301/play/a05f/index.m3u8
+#EXTINF:-1 group-title="GR",ERT 3
+http://176.65.153.4:8301/play/a05g/index.m3u8
+#EXTINF:-1 group-title="GR",MEGA
+http://176.65.153.4:8301/play/a05r/index.m3u8
+#EXTINF:-1 group-title="GR",SKAI
+http://176.65.153.4:8301/play/a05n/index.m3u8
+#EXTINF:-1 group-title="GR",STAR
+http://176.65.153.4:8301/play/a05q/index.m3u8
 #EXTINF:0 group-title="AL",Vizion Plus
 https://tringliveviz.akamaized.net/delta/105/out/u/1220_1.m3u8
 #EXTINF:0 group-title="AL",News 24
@@ -1705,11 +1705,9 @@ https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0000000000000000000000000065340a:88a5d26b2dc54896693dea815df7c592
 https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(e4)/manifest.mpd
-#EXTINF:-1 group-title="test",MTV Music IL
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-http://11.hls.gd/ch2618/mono.m3u8?token=refael.v2_QEESu5n--YZdKx_1V2yg7hlg3G-pvqI5ox7nUQVnHRyhpvSHAVlggRUUZkRrhKbMT2CKzO9BUVM
-#EXTINF:-1 group-title="test",MTV 00s IL
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-http://11.hls.gd/ch2619/mono.m3u8?token=refael.v2_zt2MzCmpY4mGhr_sC_37knrlaO-iLXEarW668b0sePuDJZotU1MjZJ7iv1wbwaFyCE1PFbulL-A
-#EXTINF:-1 group-title="test",800
+#EXTINF:-1 group-title="test",798
 http://11.hls.gd/ch1185/mono.m3u8?token=refael.v2__2uy0HpljfbHx2Onztu2QE0nWGc6xwiJFS1xVPds4ZEEmBV008AUaSV4zNR2JgbmqVkwuuYimzE
+#EXTINF:-1 group-title="test",799
+http://11.hls.gd/ch2618/mono.m3u8?token=refael.v2_QEESu5n--YZdKx_1V2yg7hlg3G-pvqI5ox7nUQVnHRyhpvSHAVlggRUUZkRrhKbMT2CKzO9BUVM
+#EXTINF:-1 group-title="test",800
+http://11.hls.gd/ch2619/mono.m3u8?token=refael.v2_zt2MzCmpY4mGhr_sC_37knrlaO-iLXEarW668b0sePuDJZotU1MjZJ7iv1wbwaFyCE1PFbulL-A
